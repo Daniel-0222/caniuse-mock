@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Can I use... Support tables for HTML5, CSS3, etc{% endblock %}
+
+{% block content %}
+<div class="feature-index">
+    {% for cat in categories %}
+    {% if by_category.get(cat) %}
+    <div class="index-category">
+        <h2 class="category-title">{{ cat }}</h2>
+        <ul class="index-list">
+            {% for feat in by_category[cat] %}
+            <li><a href="/{{ feat.id }}">{{ feat.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+    {% endfor %}
+</div>
+{% endblock %}

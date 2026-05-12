@@ -1,0 +1,7056 @@
+[
+  {
+    "id": "flexbox",
+    "title": "CSS Flexible Box Layout Module",
+    "description": "Method of positioning elements in horizontal or vertical stacks. Support includes all properties prefixed with flex, as well as display: flex, display: inline-flex, align-content, align-items, align-self, justify-content and order.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "layout",
+      "flexbox"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.95,
+    "usage_global_prefix": 0.18,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "CSS Tricks Guide",
+        "url": "#"
+      }
+    ],
+    "notes": "Some older browsers require vendor-prefixed properties.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-20",
+          "support": "n"
+        },
+        {
+          "version_range": "21-28",
+          "support": "a"
+        },
+        {
+          "version_range": "29-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-6.1",
+          "support": "n"
+        },
+        {
+          "version_range": "6.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-21",
+          "support": "n"
+        },
+        {
+          "version_range": "22-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2012-03-15"
+  },
+  {
+    "id": "css-grid",
+    "title": "CSS Grid Layout (level 1)",
+    "description": "Method of using a grid concept to lay out content, providing a mechanism for authors to divide available space for layout into columns and rows using a set of predictable sizing behaviors.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "layout",
+      "grid"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.47,
+    "usage_global_prefix": 0.14,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "Grid by Example",
+        "url": "#"
+      }
+    ],
+    "notes": "Includes support for all grid-* properties and the fr unit.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-56",
+          "support": "n"
+        },
+        {
+          "version_range": "57-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10.1",
+          "support": "n"
+        },
+        {
+          "version_range": "10.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-51",
+          "support": "n"
+        },
+        {
+          "version_range": "52-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-43",
+          "support": "n"
+        },
+        {
+          "version_range": "44-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "a"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-01-01"
+  },
+  {
+    "id": "webp",
+    "title": "WebP image format",
+    "description": "Image format that supports lossy and lossless compression, as well as animation and alpha transparency. Created by Google.",
+    "spec_status": "Other",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "image",
+      "webp",
+      "compression"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.82,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "Google Developers",
+        "url": "#"
+      }
+    ],
+    "notes": "Safari added support in version 14 (macOS Big Sur).",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-31",
+          "support": "n"
+        },
+        {
+          "version_range": "32-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-17",
+          "support": "n"
+        },
+        {
+          "version_range": "18-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-14",
+          "support": "n"
+        },
+        {
+          "version_range": "14-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-64",
+          "support": "n"
+        },
+        {
+          "version_range": "65-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-18",
+          "support": "n"
+        },
+        {
+          "version_range": "19-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2013-06-01"
+  },
+  {
+    "id": "fetch",
+    "title": "Fetch API",
+    "description": "A modern replacement for XMLHttpRequest, providing a cleaner interface for making HTTP requests with Promises.",
+    "spec_status": "LS",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "api",
+      "fetch",
+      "ajax",
+      "http"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.51,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-41",
+          "support": "n"
+        },
+        {
+          "version_range": "42-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-13",
+          "support": "n"
+        },
+        {
+          "version_range": "14-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10.1",
+          "support": "n"
+        },
+        {
+          "version_range": "10.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-38",
+          "support": "n"
+        },
+        {
+          "version_range": "39-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-28",
+          "support": "n"
+        },
+        {
+          "version_range": "29-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2015-03-01"
+  },
+  {
+    "id": "promises",
+    "title": "Promises",
+    "description": "A JavaScript mechanism for executing code after a given asynchronous operation completes, avoiding the need for deeply nested callback functions.",
+    "spec_status": "Other",
+    "categories": [
+      "JS"
+    ],
+    "tags": [
+      "js",
+      "async",
+      "promises"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.63,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-32",
+          "support": "n"
+        },
+        {
+          "version_range": "33-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-7.1",
+          "support": "n"
+        },
+        {
+          "version_range": "7.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-28",
+          "support": "n"
+        },
+        {
+          "version_range": "29-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-19",
+          "support": "n"
+        },
+        {
+          "version_range": "20-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-06-01"
+  },
+  {
+    "id": "css-variables",
+    "title": "CSS Custom Properties (Variables)",
+    "description": "Permits the declaration and usage of cascading variables in stylesheets using the --variable-name: value syntax and var(--variable-name) function.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "variables",
+      "custom-properties"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.82,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-48",
+          "support": "n"
+        },
+        {
+          "version_range": "49-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9.1",
+          "support": "n"
+        },
+        {
+          "version_range": "9.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-30",
+          "support": "n"
+        },
+        {
+          "version_range": "31-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-35",
+          "support": "n"
+        },
+        {
+          "version_range": "36-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-09-01"
+  },
+  {
+    "id": "webgl",
+    "title": "WebGL - 3D Canvas graphics",
+    "description": "Method of generating dynamic 3D graphics using JavaScript, accelerated through hardware.",
+    "spec_status": "REC",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "canvas",
+      "3d",
+      "webgl",
+      "graphics"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.18,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "WebGL Fundamentals",
+        "url": "#"
+      }
+    ],
+    "notes": "Some mobile browsers have limited WebGL support.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-32",
+          "support": "n"
+        },
+        {
+          "version_range": "33-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-8",
+          "support": "n"
+        },
+        {
+          "version_range": "8-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-23",
+          "support": "n"
+        },
+        {
+          "version_range": "24-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-19",
+          "support": "n"
+        },
+        {
+          "version_range": "20-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2011-01-01"
+  },
+  {
+    "id": "websockets",
+    "title": "Web Sockets",
+    "description": "Bidirectional communication technology for web apps, enabling real-time data transfer between client and server.",
+    "spec_status": "REC",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "websockets",
+      "realtime",
+      "api"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.42,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-7",
+          "support": "n"
+        },
+        {
+          "version_range": "7-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-10",
+          "support": "n"
+        },
+        {
+          "version_range": "11-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2010-06-01"
+  },
+  {
+    "id": "serviceworkers",
+    "title": "Service Workers",
+    "description": "Method that enables applications to take advantage of persistent background processing, including hooks to enable bootstrapping of web applications while offline.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "offline",
+      "pwa",
+      "service-worker"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.08,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "Introduction to Service Workers",
+        "url": "#"
+      }
+    ],
+    "notes": "Not supported in IE or Opera Mini.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-39",
+          "support": "n"
+        },
+        {
+          "version_range": "40-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-16",
+          "support": "n"
+        },
+        {
+          "version_range": "17-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11.1",
+          "support": "n"
+        },
+        {
+          "version_range": "11.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-43",
+          "support": "n"
+        },
+        {
+          "version_range": "44-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-26",
+          "support": "n"
+        },
+        {
+          "version_range": "27-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2015-01-01"
+  },
+  {
+    "id": "css-animation",
+    "title": "CSS Animation",
+    "description": "Complex method of animating certain properties of an element using keyframes.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "animation",
+      "keyframes"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.59,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-42",
+          "support": "n"
+        },
+        {
+          "version_range": "43-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9",
+          "support": "n"
+        },
+        {
+          "version_range": "9-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-29",
+          "support": "n"
+        },
+        {
+          "version_range": "30-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2011-03-01"
+  },
+  {
+    "id": "border-radius",
+    "title": "CSS3 Border-radius (rounded corners)",
+    "description": "Method of making the border corners round. Can also be used to create circles.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "border",
+      "radius",
+      "rounded"
+    ],
+    "baseline": "widely",
+    "usage_global": 98.12,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-5",
+          "support": "n"
+        },
+        {
+          "version_range": "5-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-9",
+          "support": "n"
+        },
+        {
+          "version_range": "10-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2008-01-01"
+  },
+  {
+    "id": "transforms2d",
+    "title": "CSS3 2D Transforms",
+    "description": "Method of transforming an element including rotating, scaling, etc. using the transform property.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "transforms",
+      "rotate",
+      "scale"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.95,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-35",
+          "support": "n"
+        },
+        {
+          "version_range": "36-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9",
+          "support": "n"
+        },
+        {
+          "version_range": "9-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-22",
+          "support": "n"
+        },
+        {
+          "version_range": "23-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2009-06-01"
+  },
+  {
+    "id": "webrtc",
+    "title": "WebRTC Peer-to-peer connections",
+    "description": "Method of allowing two users to communicate directly, browser to browser using the RTCPeerConnection API.",
+    "spec_status": "CR",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "webrtc",
+      "peer",
+      "video",
+      "audio"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.28,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Not supported in IE.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-55",
+          "support": "n"
+        },
+        {
+          "version_range": "56-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11",
+          "support": "n"
+        },
+        {
+          "version_range": "11-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-43",
+          "support": "n"
+        },
+        {
+          "version_range": "44-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-42",
+          "support": "n"
+        },
+        {
+          "version_range": "43-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2013-09-01"
+  },
+  {
+    "id": "es6-module",
+    "title": "JavaScript modules via script tag",
+    "description": "Loading JavaScript module scripts using <script type=\"module\">. Module scripts support import/export syntax and are deferred by default.",
+    "spec_status": "LS",
+    "categories": [
+      "JS"
+    ],
+    "tags": [
+      "js",
+      "modules",
+      "import",
+      "export"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.61,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-60",
+          "support": "n"
+        },
+        {
+          "version_range": "61-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11",
+          "support": "n"
+        },
+        {
+          "version_range": "11-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-59",
+          "support": "n"
+        },
+        {
+          "version_range": "60-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-47",
+          "support": "n"
+        },
+        {
+          "version_range": "48-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2017-01-01"
+  },
+  {
+    "id": "async-functions",
+    "title": "Async functions",
+    "description": "Allow the use of the await keyword with Promises, simplifying asynchronous code to look synchronous.",
+    "spec_status": "Other",
+    "categories": [
+      "JS"
+    ],
+    "tags": [
+      "js",
+      "async",
+      "await",
+      "promises"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.74,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-54",
+          "support": "n"
+        },
+        {
+          "version_range": "55-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10.1",
+          "support": "n"
+        },
+        {
+          "version_range": "10.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-51",
+          "support": "n"
+        },
+        {
+          "version_range": "52-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-41",
+          "support": "n"
+        },
+        {
+          "version_range": "42-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-06-01"
+  },
+  {
+    "id": "shadowdomv1",
+    "title": "Shadow DOM (V1)",
+    "description": "Method of establishing and maintaining functional boundaries between DOM trees and how these trees interact with each other.",
+    "spec_status": "WD",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "shadow-dom",
+      "web-components"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.88,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-52",
+          "support": "n"
+        },
+        {
+          "version_range": "53-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10",
+          "support": "n"
+        },
+        {
+          "version_range": "10-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-62",
+          "support": "n"
+        },
+        {
+          "version_range": "63-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-39",
+          "support": "n"
+        },
+        {
+          "version_range": "40-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-01-01"
+  },
+  {
+    "id": "custom-elementsv1",
+    "title": "Custom Elements (V1)",
+    "description": "Method of defining and using new types of DOM elements within a document.",
+    "spec_status": "WD",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "custom-elements",
+      "web-components"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.88,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-53",
+          "support": "n"
+        },
+        {
+          "version_range": "54-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10.1",
+          "support": "n"
+        },
+        {
+          "version_range": "10.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-62",
+          "support": "n"
+        },
+        {
+          "version_range": "63-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-40",
+          "support": "n"
+        },
+        {
+          "version_range": "41-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-01-01"
+  },
+  {
+    "id": "wasm",
+    "title": "WebAssembly",
+    "description": "A binary instruction format providing near-native performance for web applications, serving as a compilation target for languages like C, C++, and Rust.",
+    "spec_status": "Other",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "wasm",
+      "webassembly",
+      "performance"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.58,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "WebAssembly.org",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-56",
+          "support": "n"
+        },
+        {
+          "version_range": "57-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11",
+          "support": "n"
+        },
+        {
+          "version_range": "11-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-51",
+          "support": "n"
+        },
+        {
+          "version_range": "52-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-43",
+          "support": "n"
+        },
+        {
+          "version_range": "44-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2017-03-01"
+  },
+  {
+    "id": "css-filters",
+    "title": "CSS Filter Effects",
+    "description": "Method of applying filter effects like blur, grayscale, brightness, contrast and hue rotation to elements using the filter property.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "filter",
+      "blur",
+      "grayscale"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.72,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-52",
+          "support": "n"
+        },
+        {
+          "version_range": "53-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9.1",
+          "support": "n"
+        },
+        {
+          "version_range": "9.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-34",
+          "support": "n"
+        },
+        {
+          "version_range": "35-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-39",
+          "support": "n"
+        },
+        {
+          "version_range": "40-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2012-06-01"
+  },
+  {
+    "id": "css-gradients",
+    "title": "CSS Gradients",
+    "description": "Method of defining a linear or radial color gradient as a CSS image using linear-gradient() and radial-gradient().",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "gradient",
+      "linear",
+      "radial",
+      "background"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.85,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-25",
+          "support": "n"
+        },
+        {
+          "version_range": "26-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-6.1",
+          "support": "n"
+        },
+        {
+          "version_range": "6.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2010-01-01"
+  },
+  {
+    "id": "calc",
+    "title": "calc() as CSS unit value",
+    "description": "Method of allowing calculated values for length units, e.g. width: calc(100% - 3em).",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "calc",
+      "math",
+      "unit"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.68,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-25",
+          "support": "n"
+        },
+        {
+          "version_range": "26-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-7",
+          "support": "n"
+        },
+        {
+          "version_range": "7-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "a"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2012-01-01"
+  },
+  {
+    "id": "viewport-units",
+    "title": "Viewport units: vw, vh, vmin, vmax",
+    "description": "Length units representing a percentage of the current viewport dimensions: width (vw), height (vh), smaller of the two (vmin), or larger of the two (vmax).",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "viewport",
+      "units",
+      "vw",
+      "vh"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.34,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-25",
+          "support": "n"
+        },
+        {
+          "version_range": "26-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-8",
+          "support": "n"
+        },
+        {
+          "version_range": "8-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-18",
+          "support": "n"
+        },
+        {
+          "version_range": "19-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "a"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2012-06-01"
+  },
+  {
+    "id": "object-fit",
+    "title": "CSS3 object-fit/object-position",
+    "description": "Method of specifying how an object (image or video) should fit inside its box, similar to background-size for background images.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "object-fit",
+      "image",
+      "video"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.42,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-31",
+          "support": "n"
+        },
+        {
+          "version_range": "32-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10",
+          "support": "n"
+        },
+        {
+          "version_range": "10-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-35",
+          "support": "n"
+        },
+        {
+          "version_range": "36-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-18",
+          "support": "n"
+        },
+        {
+          "version_range": "19-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-03-01"
+  },
+  {
+    "id": "css-sticky",
+    "title": "CSS position:sticky",
+    "description": "Keeps elements positioned as fixed or relative depending on how it appears in the viewport. If the element is within the viewport it behaves like position:relative, otherwise it behaves like position:fixed.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "sticky",
+      "position",
+      "scroll"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.82,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-55",
+          "support": "n"
+        },
+        {
+          "version_range": "56-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-13",
+          "support": "n"
+        },
+        {
+          "version_range": "13-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-58",
+          "support": "n"
+        },
+        {
+          "version_range": "59-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-42",
+          "support": "n"
+        },
+        {
+          "version_range": "43-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2013-06-01"
+  },
+  {
+    "id": "dialog",
+    "title": "Dialog element",
+    "description": "Method of easily creating custom dialog/modal boxes via the <dialog> element, with associated JavaScript methods.",
+    "spec_status": "LS",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "dialog",
+      "modal",
+      "popup"
+    ],
+    "baseline": "newly",
+    "usage_global": 94.21,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-36",
+          "support": "n"
+        },
+        {
+          "version_range": "37-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-97",
+          "support": "n"
+        },
+        {
+          "version_range": "98-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-23",
+          "support": "n"
+        },
+        {
+          "version_range": "24-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-09-01"
+  },
+  {
+    "id": "container-queries",
+    "title": "CSS Container Queries (Size)",
+    "description": "Allows styling elements based on the size of their container using @container rules, as an alternative to media queries.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "container",
+      "queries",
+      "responsive"
+    ],
+    "baseline": "newly",
+    "usage_global": 90.85,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-104",
+          "support": "n"
+        },
+        {
+          "version_range": "105-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-104",
+          "support": "n"
+        },
+        {
+          "version_range": "105-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-16.0",
+          "support": "n"
+        },
+        {
+          "version_range": "16.0-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-109",
+          "support": "n"
+        },
+        {
+          "version_range": "110-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-90",
+          "support": "n"
+        },
+        {
+          "version_range": "91-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2022-01-01"
+  },
+  {
+    "id": "css-nesting",
+    "title": "CSS Nesting",
+    "description": "Allows nesting of CSS rules inside other rules, reducing repetition and improving readability, similar to preprocessors like Sass.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "nesting",
+      "selectors"
+    ],
+    "baseline": "newly",
+    "usage_global": 87.62,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-119",
+          "support": "n"
+        },
+        {
+          "version_range": "120-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-119",
+          "support": "n"
+        },
+        {
+          "version_range": "120-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-17.2",
+          "support": "n"
+        },
+        {
+          "version_range": "17.2-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-116",
+          "support": "n"
+        },
+        {
+          "version_range": "117-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-105",
+          "support": "n"
+        },
+        {
+          "version_range": "106-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2023-06-01"
+  },
+  {
+    "id": "view-transitions",
+    "title": "View Transitions API (same-document)",
+    "description": "Provides a mechanism for easily creating animated transitions between different website views/states within a single document.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "transitions",
+      "animation",
+      "spa"
+    ],
+    "baseline": "newly",
+    "usage_global": 78.42,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Not yet supported in Firefox.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-110",
+          "support": "n"
+        },
+        {
+          "version_range": "111-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-110",
+          "support": "n"
+        },
+        {
+          "version_range": "111-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-18.0",
+          "support": "n"
+        },
+        {
+          "version_range": "18.0-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-150",
+          "support": "n"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-96",
+          "support": "n"
+        },
+        {
+          "version_range": "97-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2023-03-01"
+  },
+  {
+    "id": "css-has",
+    "title": ":has() CSS relational pseudo-class",
+    "description": "Selects an element if any of the relative selectors passed as parameters match at least one element when anchored against this element.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "has",
+      "selector",
+      "parent"
+    ],
+    "baseline": "newly",
+    "usage_global": 90.48,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-104",
+          "support": "n"
+        },
+        {
+          "version_range": "105-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-104",
+          "support": "n"
+        },
+        {
+          "version_range": "105-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-120",
+          "support": "n"
+        },
+        {
+          "version_range": "121-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-90",
+          "support": "n"
+        },
+        {
+          "version_range": "91-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2022-03-01"
+  },
+  {
+    "id": "css-subgrid",
+    "title": "CSS Subgrid",
+    "description": "Allows a grid item to inherit grid tracks from its parent grid container using the subgrid keyword.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "grid",
+      "subgrid",
+      "layout"
+    ],
+    "baseline": "newly",
+    "usage_global": 87.15,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-116",
+          "support": "n"
+        },
+        {
+          "version_range": "117-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-116",
+          "support": "n"
+        },
+        {
+          "version_range": "117-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-16.0",
+          "support": "n"
+        },
+        {
+          "version_range": "16.0-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-70",
+          "support": "n"
+        },
+        {
+          "version_range": "71-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-102",
+          "support": "n"
+        },
+        {
+          "version_range": "103-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2019-09-01"
+  },
+  {
+    "id": "css-color-function",
+    "title": "CSS color() function",
+    "description": "Allows specifying colors in various color spaces like display-p3, srgb, a98-rgb, prophoto-rgb using the color() function.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "color",
+      "p3",
+      "gamut"
+    ],
+    "baseline": "newly",
+    "usage_global": 88.92,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-110",
+          "support": "n"
+        },
+        {
+          "version_range": "111-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-110",
+          "support": "n"
+        },
+        {
+          "version_range": "111-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.0",
+          "support": "n"
+        },
+        {
+          "version_range": "15.0-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-112",
+          "support": "n"
+        },
+        {
+          "version_range": "113-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-96",
+          "support": "n"
+        },
+        {
+          "version_range": "97-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2022-06-01"
+  },
+  {
+    "id": "css-cascade-layers",
+    "title": "CSS Cascade Layers",
+    "description": "Allows authors to explicitly control the ordering of CSS rule layers using @layer, providing more structured control over the cascade.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "cascade",
+      "layers",
+      "specificity"
+    ],
+    "baseline": "newly",
+    "usage_global": 92.14,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-98",
+          "support": "n"
+        },
+        {
+          "version_range": "99-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-98",
+          "support": "n"
+        },
+        {
+          "version_range": "99-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-96",
+          "support": "n"
+        },
+        {
+          "version_range": "97-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-84",
+          "support": "n"
+        },
+        {
+          "version_range": "85-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2022-01-01"
+  },
+  {
+    "id": "css-scroll-snap",
+    "title": "CSS Scroll Snap",
+    "description": "Allows snapping of scroll position to certain points/elements after scrolling is complete, providing a native scrolling experience.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "scroll",
+      "snap",
+      "carousel"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.12,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-68",
+          "support": "n"
+        },
+        {
+          "version_range": "69-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11",
+          "support": "n"
+        },
+        {
+          "version_range": "11-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-67",
+          "support": "n"
+        },
+        {
+          "version_range": "68-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-55",
+          "support": "n"
+        },
+        {
+          "version_range": "56-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-06-01"
+  },
+  {
+    "id": "web-share",
+    "title": "Web Share API",
+    "description": "Allows a site to share data (text, URLs, files) to user-selected share targets using the native OS sharing mechanism.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "share",
+      "api",
+      "mobile"
+    ],
+    "baseline": "newly",
+    "usage_global": 82.65,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Desktop support is limited; best on mobile.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-88",
+          "support": "n"
+        },
+        {
+          "version_range": "89-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-92",
+          "support": "n"
+        },
+        {
+          "version_range": "93-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-12.1",
+          "support": "n"
+        },
+        {
+          "version_range": "12.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-150",
+          "support": "n"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-74",
+          "support": "n"
+        },
+        {
+          "version_range": "75-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2019-01-01"
+  },
+  {
+    "id": "webgpu",
+    "title": "WebGPU",
+    "description": "A modern graphics API for the web that provides access to GPU hardware for rendering and computation, succeeding WebGL.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "gpu",
+      "graphics",
+      "compute",
+      "3d"
+    ],
+    "baseline": null,
+    "usage_global": 72.35,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      },
+      {
+        "title": "WebGPU Spec",
+        "url": "#"
+      }
+    ],
+    "notes": "Still evolving. Safari support is behind a flag.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-112",
+          "support": "n"
+        },
+        {
+          "version_range": "113-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-112",
+          "support": "n"
+        },
+        {
+          "version_range": "113-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-26.4",
+          "support": "n"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-150",
+          "support": "n"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-98",
+          "support": "n"
+        },
+        {
+          "version_range": "99-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "n"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2023-04-01"
+  },
+  {
+    "id": "css-transition",
+    "title": "CSS Transitions",
+    "description": "Method of animating changes to CSS properties using transition-property, transition-duration, transition-timing-function and transition-delay.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "transition",
+      "animation"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.82,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-25",
+          "support": "n"
+        },
+        {
+          "version_range": "26-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-6.1",
+          "support": "n"
+        },
+        {
+          "version_range": "6.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2009-01-01"
+  },
+  {
+    "id": "canvas",
+    "title": "Canvas (basic support)",
+    "description": "Method of generating and manipulating 2D graphics using JavaScript via the <canvas> element and Canvas API.",
+    "spec_status": "REC",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "canvas",
+      "2d",
+      "graphics"
+    ],
+    "baseline": "widely",
+    "usage_global": 98.25,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-3.1",
+          "support": "n"
+        },
+        {
+          "version_range": "3.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-1",
+          "support": "n"
+        },
+        {
+          "version_range": "2-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-8",
+          "support": "n"
+        },
+        {
+          "version_range": "9-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2008-01-01"
+  },
+  {
+    "id": "svg",
+    "title": "SVG (basic support)",
+    "description": "Method of displaying basic SVG (Scalable Vector Graphics) using the <svg> element.",
+    "spec_status": "REC",
+    "categories": [
+      "SVG"
+    ],
+    "tags": [
+      "svg",
+      "vector",
+      "graphics"
+    ],
+    "baseline": "widely",
+    "usage_global": 98.01,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-3.2",
+          "support": "n"
+        },
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-2",
+          "support": "n"
+        },
+        {
+          "version_range": "3-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-9",
+          "support": "n"
+        },
+        {
+          "version_range": "10-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2008-01-01"
+  },
+  {
+    "id": "geolocation",
+    "title": "Geolocation",
+    "description": "Method of informing a website of the user's geographical location via navigator.geolocation.",
+    "spec_status": "REC",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "geolocation",
+      "location",
+      "gps"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.15,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Requires HTTPS in modern browsers.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-4",
+          "support": "n"
+        },
+        {
+          "version_range": "5-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-5",
+          "support": "n"
+        },
+        {
+          "version_range": "5-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-2",
+          "support": "n"
+        },
+        {
+          "version_range": "3-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-9",
+          "support": "n"
+        },
+        {
+          "version_range": "10-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2009-06-01"
+  },
+  {
+    "id": "intersectionobserver",
+    "title": "Intersection Observer",
+    "description": "API that can be used to understand the visibility and position of DOM elements relative to a containing element or viewport.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "intersection",
+      "observer",
+      "lazy",
+      "scroll"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.98,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-50",
+          "support": "n"
+        },
+        {
+          "version_range": "51-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-12.1",
+          "support": "n"
+        },
+        {
+          "version_range": "12.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-54",
+          "support": "n"
+        },
+        {
+          "version_range": "55-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-37",
+          "support": "n"
+        },
+        {
+          "version_range": "38-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-03-01"
+  },
+  {
+    "id": "resizeobserver",
+    "title": "Resize Observer",
+    "description": "Method for monitoring changes to an element's dimensions (content or border box) without polling or attaching event handlers.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "resize",
+      "observer",
+      "responsive"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.42,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-63",
+          "support": "n"
+        },
+        {
+          "version_range": "64-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-13.1",
+          "support": "n"
+        },
+        {
+          "version_range": "13.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-68",
+          "support": "n"
+        },
+        {
+          "version_range": "69-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-50",
+          "support": "n"
+        },
+        {
+          "version_range": "51-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2018-01-01"
+  },
+  {
+    "id": "web-animation",
+    "title": "Web Animations API",
+    "description": "API for creating and controlling animations via JavaScript, providing a unified model for CSS animations and transitions.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "animation",
+      "api"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.72,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-35",
+          "support": "n"
+        },
+        {
+          "version_range": "36-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-13.1",
+          "support": "n"
+        },
+        {
+          "version_range": "13.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-47",
+          "support": "n"
+        },
+        {
+          "version_range": "48-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-22",
+          "support": "n"
+        },
+        {
+          "version_range": "23-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2015-06-01"
+  },
+  {
+    "id": "indexeddb",
+    "title": "IndexedDB",
+    "description": "Client-side storage API that provides a transactional database for storing significant amounts of structured data.",
+    "spec_status": "REC",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "storage",
+      "database",
+      "indexeddb"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.52,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-23",
+          "support": "n"
+        },
+        {
+          "version_range": "24-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-8",
+          "support": "n"
+        },
+        {
+          "version_range": "8-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "a"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2011-06-01"
+  },
+  {
+    "id": "css-grid-lanes",
+    "title": "CSS Grid Lanes",
+    "description": "Advanced grid placement features including named grid areas and line-based placement for complex grid layouts.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "grid",
+      "layout",
+      "lanes"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.47,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-56",
+          "support": "n"
+        },
+        {
+          "version_range": "57-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-15",
+          "support": "n"
+        },
+        {
+          "version_range": "16-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-10.1",
+          "support": "n"
+        },
+        {
+          "version_range": "10.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-51",
+          "support": "n"
+        },
+        {
+          "version_range": "52-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-43",
+          "support": "n"
+        },
+        {
+          "version_range": "44-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2017-03-01"
+  },
+  {
+    "id": "loading-lazy-attr",
+    "title": "Lazy loading via attribute for images & iframes",
+    "description": "A loading attribute on images and iframes gives authors control over when the browser should start loading the resource.",
+    "spec_status": "LS",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "lazy",
+      "loading",
+      "performance",
+      "images"
+    ],
+    "baseline": "widely",
+    "usage_global": 93.28,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-76",
+          "support": "n"
+        },
+        {
+          "version_range": "77-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-74",
+          "support": "n"
+        },
+        {
+          "version_range": "75-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-63",
+          "support": "n"
+        },
+        {
+          "version_range": "64-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2019-09-01"
+  },
+  {
+    "id": "avif",
+    "title": "AVIF image format",
+    "description": "A modern image format based on the AV1 video codec offering significantly better compression than WebP and JPEG.",
+    "spec_status": "Other",
+    "categories": [
+      "Other"
+    ],
+    "tags": [
+      "image",
+      "avif",
+      "compression",
+      "codec"
+    ],
+    "baseline": "newly",
+    "usage_global": 89.15,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-84",
+          "support": "n"
+        },
+        {
+          "version_range": "85-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-120",
+          "support": "n"
+        },
+        {
+          "version_range": "121-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-16.0",
+          "support": "n"
+        },
+        {
+          "version_range": "16.0-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-92",
+          "support": "n"
+        },
+        {
+          "version_range": "93-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-70",
+          "support": "n"
+        },
+        {
+          "version_range": "71-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2020-09-01"
+  },
+  {
+    "id": "webworkers",
+    "title": "Web Workers",
+    "description": "Method of running scripts in the background, separate from the main execution thread, without blocking the UI.",
+    "spec_status": "LS",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "workers",
+      "threads",
+      "background"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.85,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-4",
+          "support": "n"
+        },
+        {
+          "version_range": "4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-2",
+          "support": "n"
+        },
+        {
+          "version_range": "3-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-9",
+          "support": "n"
+        },
+        {
+          "version_range": "10-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2009-01-01"
+  },
+  {
+    "id": "history",
+    "title": "Session history management",
+    "description": "Method of manipulating the user's browser session history using history.pushState and history.replaceState.",
+    "spec_status": "LS",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "history",
+      "pushstate",
+      "spa",
+      "routing"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.92,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-4",
+          "support": "n"
+        },
+        {
+          "version_range": "5-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-6",
+          "support": "n"
+        },
+        {
+          "version_range": "6-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-10",
+          "support": "n"
+        },
+        {
+          "version_range": "11-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2010-01-01"
+  },
+  {
+    "id": "classlist",
+    "title": "classList (DOMTokenList)",
+    "description": "Method of accessing and manipulating element CSS classes via the classList property and its add, remove, toggle, contains methods.",
+    "spec_status": "LS",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "dom",
+      "classlist",
+      "css-classes"
+    ],
+    "baseline": "widely",
+    "usage_global": 97.88,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-7",
+          "support": "n"
+        },
+        {
+          "version_range": "8-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-5.1",
+          "support": "n"
+        },
+        {
+          "version_range": "5.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-2",
+          "support": "n"
+        },
+        {
+          "version_range": "3-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-10",
+          "support": "n"
+        },
+        {
+          "version_range": "11-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "a"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2010-06-01"
+  },
+  {
+    "id": "css-if",
+    "title": "CSS if() function",
+    "description": "A conditional function for CSS that allows choosing between values based on whether conditions are met, enabling inline conditional logic.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "conditional",
+      "if",
+      "function"
+    ],
+    "baseline": null,
+    "usage_global": 0,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Experimental feature, not yet implemented in any browser.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-148",
+          "support": "n"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-147",
+          "support": "n"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-26.4",
+          "support": "n"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-150",
+          "support": "n"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-131",
+          "support": "n"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "n"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "n"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "n"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "n"
+        }
+      ]
+    },
+    "date_added": "2025-01-01"
+  },
+  {
+    "id": "img-srcset",
+    "title": "Srcset and sizes attributes",
+    "description": "Method of defining a set of images to allow the browser to choose based on viewport or device conditions.",
+    "spec_status": "LS",
+    "categories": [
+      "HTML5"
+    ],
+    "tags": [
+      "html",
+      "responsive",
+      "images",
+      "srcset"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.18,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-37",
+          "support": "n"
+        },
+        {
+          "version_range": "38-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9",
+          "support": "n"
+        },
+        {
+          "version_range": "9-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-37",
+          "support": "n"
+        },
+        {
+          "version_range": "38-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-24",
+          "support": "n"
+        },
+        {
+          "version_range": "25-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2014-06-01"
+  },
+  {
+    "id": "css-backdrop-filter",
+    "title": "CSS backdrop-filter",
+    "description": "Method of applying filter effects (blur, brightness, etc.) to the area behind an element, creating frosted glass effects.",
+    "spec_status": "WD",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "backdrop",
+      "filter",
+      "blur",
+      "glass"
+    ],
+    "baseline": "widely",
+    "usage_global": 94.85,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-75",
+          "support": "n"
+        },
+        {
+          "version_range": "76-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-9",
+          "support": "n"
+        },
+        {
+          "version_range": "9-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-102",
+          "support": "n"
+        },
+        {
+          "version_range": "103-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-62",
+          "support": "n"
+        },
+        {
+          "version_range": "63-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-01-01"
+  },
+  {
+    "id": "pointer-events",
+    "title": "Pointer Events",
+    "description": "A unified event model for handling all input from mouse, touch, and pen devices using pointer events.",
+    "spec_status": "REC",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "pointer",
+      "touch",
+      "mouse",
+      "events"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.52,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-54",
+          "support": "n"
+        },
+        {
+          "version_range": "55-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-13",
+          "support": "n"
+        },
+        {
+          "version_range": "13-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-58",
+          "support": "n"
+        },
+        {
+          "version_range": "59-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-41",
+          "support": "n"
+        },
+        {
+          "version_range": "42-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2015-01-01"
+  },
+  {
+    "id": "css-containment",
+    "title": "CSS Containment",
+    "description": "The contain property allows authors to indicate that an element and its subtree are independent of the rest of the page, enabling browser optimizations.",
+    "spec_status": "REC",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "containment",
+      "contain",
+      "performance"
+    ],
+    "baseline": "widely",
+    "usage_global": 94.28,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-51",
+          "support": "n"
+        },
+        {
+          "version_range": "52-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-68",
+          "support": "n"
+        },
+        {
+          "version_range": "69-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-38",
+          "support": "n"
+        },
+        {
+          "version_range": "39-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-06-01"
+  },
+  {
+    "id": "css-logical-props",
+    "title": "CSS Logical Properties",
+    "description": "Use logical rather than physical direction/dimension mappings, e.g. margin-inline-start instead of margin-left.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "logical",
+      "rtl",
+      "i18n",
+      "direction"
+    ],
+    "baseline": "widely",
+    "usage_global": 94.72,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-86",
+          "support": "n"
+        },
+        {
+          "version_range": "87-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-86",
+          "support": "n"
+        },
+        {
+          "version_range": "87-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15",
+          "support": "n"
+        },
+        {
+          "version_range": "15-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-65",
+          "support": "n"
+        },
+        {
+          "version_range": "66-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-72",
+          "support": "n"
+        },
+        {
+          "version_range": "73-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2018-09-01"
+  },
+  {
+    "id": "csp",
+    "title": "Content Security Policy 1.0",
+    "description": "Mitigates cross-site scripting attacks by specifying trusted sources of content via an HTTP header or meta tag.",
+    "spec_status": "REC",
+    "categories": [
+      "Security"
+    ],
+    "tags": [
+      "security",
+      "csp",
+      "xss",
+      "headers"
+    ],
+    "baseline": "widely",
+    "usage_global": 96.85,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-24",
+          "support": "n"
+        },
+        {
+          "version_range": "25-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-13",
+          "support": "n"
+        },
+        {
+          "version_range": "14-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-7",
+          "support": "n"
+        },
+        {
+          "version_range": "7-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-22",
+          "support": "n"
+        },
+        {
+          "version_range": "23-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-14",
+          "support": "n"
+        },
+        {
+          "version_range": "15-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2012-01-01"
+  },
+  {
+    "id": "subresource-integrity",
+    "title": "Subresource Integrity",
+    "description": "Mechanism to verify that a fetched resource has not been manipulated, using cryptographic hashes in the integrity attribute.",
+    "spec_status": "REC",
+    "categories": [
+      "Security"
+    ],
+    "tags": [
+      "security",
+      "integrity",
+      "hash",
+      "sri"
+    ],
+    "baseline": "widely",
+    "usage_global": 95.92,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-44",
+          "support": "n"
+        },
+        {
+          "version_range": "45-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-16",
+          "support": "n"
+        },
+        {
+          "version_range": "17-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-11.1",
+          "support": "n"
+        },
+        {
+          "version_range": "11.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-42",
+          "support": "n"
+        },
+        {
+          "version_range": "43-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-31",
+          "support": "n"
+        },
+        {
+          "version_range": "32-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2015-06-01"
+  },
+  {
+    "id": "font-face",
+    "title": "@font-face Web fonts",
+    "description": "Method of using custom fonts on a web page via the @font-face rule, supporting formats like WOFF2, WOFF, TTF, and OTF.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "fonts",
+      "typography",
+      "woff"
+    ],
+    "baseline": "widely",
+    "usage_global": 98.15,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-3",
+          "support": "n"
+        },
+        {
+          "version_range": "4-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-11",
+          "support": "n"
+        },
+        {
+          "version_range": "12-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-3.1",
+          "support": "n"
+        },
+        {
+          "version_range": "3.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-2",
+          "support": "n"
+        },
+        {
+          "version_range": "3-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-9",
+          "support": "n"
+        },
+        {
+          "version_range": "10-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "y"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2008-01-01"
+  },
+  {
+    "id": "web-bluetooth",
+    "title": "Web Bluetooth API",
+    "description": "Allows websites to communicate with Bluetooth Low Energy devices via the navigator.bluetooth interface.",
+    "spec_status": "WD",
+    "categories": [
+      "JS API"
+    ],
+    "tags": [
+      "js",
+      "bluetooth",
+      "ble",
+      "hardware",
+      "iot"
+    ],
+    "baseline": null,
+    "usage_global": 68.52,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "Not supported in Firefox or Safari.",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-55",
+          "support": "n"
+        },
+        {
+          "version_range": "56-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-78",
+          "support": "n"
+        },
+        {
+          "version_range": "79-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-26.4",
+          "support": "n"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-150",
+          "support": "n"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-42",
+          "support": "n"
+        },
+        {
+          "version_range": "43-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "n"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2016-06-01"
+  },
+  {
+    "id": "css-aspect-ratio",
+    "title": "CSS aspect-ratio property",
+    "description": "Allows setting a preferred aspect ratio for an element, which will be used in the calculation of auto sizes.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "aspect-ratio",
+      "layout",
+      "responsive"
+    ],
+    "baseline": "widely",
+    "usage_global": 93.45,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-87",
+          "support": "n"
+        },
+        {
+          "version_range": "88-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-87",
+          "support": "n"
+        },
+        {
+          "version_range": "88-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15",
+          "support": "n"
+        },
+        {
+          "version_range": "15-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-88",
+          "support": "n"
+        },
+        {
+          "version_range": "89-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-73",
+          "support": "n"
+        },
+        {
+          "version_range": "74-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2021-01-01"
+  },
+  {
+    "id": "css-gap",
+    "title": "gap property for Flexbox",
+    "description": "The gap property for Flexbox containers, allowing spacing between flex items without margins.",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "gap",
+      "flexbox",
+      "spacing"
+    ],
+    "baseline": "widely",
+    "usage_global": 93.82,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-83",
+          "support": "n"
+        },
+        {
+          "version_range": "84-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-83",
+          "support": "n"
+        },
+        {
+          "version_range": "84-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-14.1",
+          "support": "n"
+        },
+        {
+          "version_range": "14.1-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-62",
+          "support": "n"
+        },
+        {
+          "version_range": "63-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-69",
+          "support": "n"
+        },
+        {
+          "version_range": "70-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2020-06-01"
+  },
+  {
+    "id": "dvh",
+    "title": "dvh (Small, Large, and Dynamic viewport units)",
+    "description": "Viewport units that account for dynamic browser UI like mobile address bars: svh/svw (small), lvh/lvw (large), dvh/dvw (dynamic).",
+    "spec_status": "CR",
+    "categories": [
+      "CSS"
+    ],
+    "tags": [
+      "css",
+      "viewport",
+      "units",
+      "dvh",
+      "svh",
+      "lvh",
+      "mobile"
+    ],
+    "baseline": "newly",
+    "usage_global": 89.72,
+    "usage_global_prefix": 0,
+    "links": [
+      {
+        "title": "MDN Web Docs",
+        "url": "#"
+      }
+    ],
+    "notes": "",
+    "support": {
+      "chrome": [
+        {
+          "version_range": "4-107",
+          "support": "n"
+        },
+        {
+          "version_range": "108-148",
+          "support": "y"
+        }
+      ],
+      "edge": [
+        {
+          "version_range": "12-107",
+          "support": "n"
+        },
+        {
+          "version_range": "108-147",
+          "support": "y"
+        }
+      ],
+      "safari": [
+        {
+          "version_range": "3.1-15.4",
+          "support": "n"
+        },
+        {
+          "version_range": "15.4-26.4",
+          "support": "y"
+        }
+      ],
+      "firefox": [
+        {
+          "version_range": "2-100",
+          "support": "n"
+        },
+        {
+          "version_range": "101-150",
+          "support": "y"
+        }
+      ],
+      "opera": [
+        {
+          "version_range": "9-93",
+          "support": "n"
+        },
+        {
+          "version_range": "94-131",
+          "support": "y"
+        }
+      ],
+      "ie": [
+        {
+          "version_range": "6-11",
+          "support": "n"
+        }
+      ],
+      "chrome_android": [
+        {
+          "version_range": "147",
+          "support": "y"
+        }
+      ],
+      "safari_ios": [
+        {
+          "version_range": "3.2-26.4",
+          "support": "y"
+        }
+      ],
+      "samsung": [
+        {
+          "version_range": "4-29",
+          "support": "y"
+        }
+      ],
+      "opera_mini": [
+        {
+          "version_range": "all",
+          "support": "n"
+        }
+      ],
+      "opera_mobile": [
+        {
+          "version_range": "80",
+          "support": "y"
+        }
+      ]
+    },
+    "date_added": "2022-09-01"
+  }
+]

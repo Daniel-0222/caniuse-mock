@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Browser comparison | Can I use... Support tables for HTML5, CSS3, etc{% endblock %}
+
+{% block content %}
+<div class="comparison-page">
+    <div class="comparison-header">
+        <h2>Browser comparison</h2>
+        <button class="btn-reset" id="resetBtn">Reset selected browsers</button>
+    </div>
+
+    <p>Select browser versions to compare</p>
+
+    <div class="category-filters">
+        <strong>Categories</strong>
+        {% for cat in categories %}
+        <label class="cat-checkbox">
+            <input type="checkbox" name="category" value="{{ cat }}" checked> {{ cat }}
+        </label>
+        {% endfor %}
+        <label class="cat-checkbox">
+            <input type="checkbox" name="category" value="All" checked> All
+        </label>
+    </div>
+
+    <div class="browser-selection">
+        {% for bid in ['chrome', 'edge', 'safari', 'firefox', 'opera', 'ie'] %}
+        <div class="browser-block">
+            <h3 class="browser-block-name">{{ browsers[bid].name }}</h3>
+            <div class="version-checkboxes">
+                {% if bid == 'chrome' %}
+                    {% for v in range(4, 149) %}
+                    <label class="ver-check {% if v == browsers[bid].current %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% elif bid == 'edge' %}
+                    {% for v in range(12, 148) %}
+                    <label class="ver-check {% if v == browsers[bid].current %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% elif bid == 'firefox' %}
+                    {% for v in range(2, 151) %}
+                    <label class="ver-check {% if v == browsers[bid].current %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% elif bid == 'opera' %}
+                    {% for v in range(9, 132) %}
+                    <label class="ver-check {% if v == browsers[bid].current %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% elif bid == 'ie' %}
+                    {% for v in [6, 7, 8, 9, 10, 11] %}
+                    <label class="ver-check {% if v == 11 %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% elif bid == 'safari' %}
+                    {% for v in ['3.1','4','5','5.1','6','6.1','7','7.1','8','9','9.1','10','10.1','11','11.1','12','13','14','15','15.4','16.0','16.4','17.0','17.4','18.0','26.4'] %}
+                    <label class="ver-check {% if v == '26.4' %}current{% endif %}">
+                        <input type="checkbox" name="browser" value="{{ bid }}-{{ v }}"> {{ v }}
+                    </label>
+                    {% endfor %}
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div id="comparisonResults" class="comparison-results" style="display:none;">
+        <h3>Comparison Results</h3>
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th id="compHeaders"></th>
+                </tr>
+            </thead>
+            <tbody id="compBody">
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

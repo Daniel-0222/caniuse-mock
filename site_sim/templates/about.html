@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}About | Can I use... Support tables for HTML5, CSS3, etc{% endblock %}
+
+{% block content %}
+<div class="about-page">
+    <h2>About this site</h2>
+    <p>"Can I use" provides up-to-date browser support tables for support of front-end web technologies on desktop and mobile web browsers.</p>
+
+    <h3>How it works</h3>
+    <p>The site tracks browser support data for various web platform features, including HTML5, CSS3, SVG, JavaScript APIs, and more. Data is sourced from browser vendors, specification status, and community contributions.</p>
+
+    <h3>Support legend</h3>
+    <div class="legend">
+        <div class="legend-item"><span class="legend-color y"></span> Supported</div>
+        <div class="legend-item"><span class="legend-color a"></span> Partial support</div>
+        <div class="legend-item"><span class="legend-color n"></span> Not supported</div>
+        <div class="legend-item"><span class="legend-color u"></span> Unknown</div>
+    </div>
+
+    <h3>Browser versions</h3>
+    <p>Current browser versions tracked:</p>
+    <ul>
+        <li>Chrome 148</li>
+        <li>Edge 147</li>
+        <li>Safari 26.4</li>
+        <li>Firefox 150</li>
+        <li>Opera 131</li>
+        <li>IE 11 (no longer updated)</li>
+    </ul>
+
+    <h3>Spec status legend</h3>
+    <ul>
+        <li><strong>REC</strong> - W3C Recommendation</li>
+        <li><strong>CR</strong> - W3C Candidate Recommendation</li>
+        <li><strong>WD</strong> - W3C Working Draft</li>
+        <li><strong>LS</strong> - WHATWG Living Standard</li>
+        <li><strong>Other</strong> - Non-W3C specification</li>
+    </ul>
+
+    <h3>Contact</h3>
+    <p>This is a mock site for testing purposes.</p>
+</div>
+{% endblock %}

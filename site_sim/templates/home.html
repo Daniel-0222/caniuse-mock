@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="home-actions">
+    <a href="/ciu/index" class="btn-index">Index of features</a>
+    <a href="#" class="btn-filter">&#9660; Filter features</a>
+</div>
+
+<div class="home-grid">
+    <div class="home-section">
+        <h2>Latest features</h2>
+        <ul class="feature-list">
+            {% for feat in latest %}
+            <li><a href="/{{ feat.id }}">{{ feat.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="home-section">
+        <h2>Most searched features</h2>
+        <ol class="feature-list numbered">
+            {% for feat in most_searched %}
+            <li><a href="/{{ feat.id }}">{{ feat.title }}</a></li>
+            {% endfor %}
+        </ol>
+    </div>
+
+    <div class="home-section">
+        <h2>Test a feature</h2>
+        <p>Our partnership with <a href="#" class="text-link">BrowserStack</a> now lets you test your website for compatibility across 2,000+ real browsers and devices.</p>
+        <p>Test on:</p>
+        <ul class="feature-list">
+            <li><a href="#">IE 11</a></li>
+            <li><a href="#">Safari 17</a></li>
+            <li><a href="#">Safari on iPhone 14</a></li>
+            <li><a href="#">Chrome on Galaxy S23</a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="home-grid">
+    <div class="home-section">
+        <h2>Did you know?</h2>
+        <p>If a feature you're looking for is not available on the site, you can <a href="#" class="text-link">vote to have it included</a>. Better yet, if you've done the research you can even <a href="#" class="text-link">submit a feature</a> yourself.</p>
+    </div>
+
+    <div class="home-section">
+        <h2>Third party tools</h2>
+        <ul class="feature-list">
+            <li><a href="#">The CanIUse Embed &mdash; Add support tables to your site</a></li>
+            <li><a href="#">Caniuse Component &mdash; Add support tables to your presentations</a></li>
+        </ul>
+    </div>
+
+    <div class="home-section">
+        <h2>Browser scores</h2>
+        <div class="score-tabs">
+            <button class="score-tab active">Current version</button>
+            <button class="score-tab">Dev version</button>
+        </div>
+        <div class="browser-scores">
+            {% for bid, info in scores.items() %}
+            {% if bid in ['chrome', 'safari', 'firefox', 'edge', 'opera'] %}
+            <div class="score-bar">
+                <span class="score-label">{{ info.name }} {{ info.version }}: {{ info.score }}</span>
+                <div class="score-fill" style="width: {{ (info.score / 62 * 100)|int }}%"></div>
+            </div>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}

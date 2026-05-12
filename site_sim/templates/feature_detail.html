@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block title %}{{ feature.title }} | Can I use... Support tables for HTML5, CSS3, etc{% endblock %}
+
+{% block content %}
+<div class="feature-detail">
+    <div class="feature-card">
+        <div class="feature-header">
+            <div class="feature-left">
+                <a href="/{{ feature.id }}" class="feature-hash">#</a>
+                <h2 class="feature-title">
+                    {{ feature.title }}
+                    {% if feature.spec_status %}
+                    <span class="spec-badge">&#128196; - {{ feature.spec_status }}</span>
+                    {% endif %}
+                </h2>
+                <a href="#" class="feature-star">&#9734;</a>
+            </div>
+            <div class="feature-usage">
+                <table class="usage-table">
+                    <tr><td>Usage</td><td>% of</td><td colspan="3"><select class="usage-select"><option>all users</option></select></td><td>?</td></tr>
+                    <tr>
+                        <td>Global</td>
+                        <td colspan="2" class="usage-green">{{ "%.2f"|format(feature.usage_global) }}%</td>
+                        <td>+ {{ "%.2f"|format(feature.usage_global_prefix) }}%</td>
+                        <td>=</td>
+                        <td class="usage-total">{{ "%.2f"|format(feature.usage_global + feature.usage_global_prefix) }}%</td>
+                    </tr>
+                    {% if feature.usage_global_prefix > 0 %}
+                    <tr>
+                        <td>unprefixed:</td>
+                        <td colspan="2" class="usage-green">{{ "%.2f"|format(feature.usage_global) }}%</td>
+                        <td>+ {{ "%.2f"|format(feature.usage_global_prefix) }}%</td>
+                        <td>=</td>
+                        <td class="usage-total">{{ "%.2f"|format(feature.usage_global + feature.usage_global_prefix - 0.05) }}%</td>
+                    </tr>
+                    {% endif %}
+                </table>
+            </div>
+        </div>
+
+        {% if feature.baseline %}
+        <div class="baseline-badge baseline-{{ feature.baseline }}">
+            <span class="baseline-icon">&#10004;</span>
+            <strong>Baseline</strong>
+            {% if feature.baseline == 'widely' %}
+            Widely available across major browsers
+            {% else %}
+            Newly available across major browsers
+            {% endif %}
+            <a href="#" class="baseline-info">&#9432;</a>
+            <a href="#" class="baseline-flag">&#9873;</a>
+        </div>
+        {% endif %}
+
+        <p class="feature-description">{{ feature.description }}</p>
+
+        <div class="view-options">
+            <button class="view-opt active">Current aligned</button>
+            <button class="view-opt">Usage relative</button>
+            <button class="view-opt">Date relative</button>
+            <span class="view-spacer"></span>
+            <button class="view-opt">Filtered</button>
+            <button class="view-opt active-alt">All</button>
+            <button class="view-opt">&#9881;</button>
+        </div>
+
+        <div class="support-table">
+            <div class="browser-columns desktop">
+                {% for bid in desktop_browsers %}
+                <div class="browser-col">
+                    <div class="browser-name">{{ browsers[bid].name }}</div>
+                    {% for entry in feature.support.get(bid, []) %}
+                    <div class="version-cell {{ get_support_class(entry.support) }}">
+                        {{ entry.version_range }}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endfor %}
+            </div>
+            <div class="browser-columns mobile">
+                {% for bid in mobile_browsers %}
+                <div class="browser-col">
+                    <div class="browser-name">{{ browsers[bid].name }}</div>
+                    {% for entry in feature.support.get(bid, []) %}
+                    <div class="version-cell {{ get_support_class(entry.support) }}">
+                        {{ entry.version_range }}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        {% if feature.notes %}
+        <div class="feature-notes">
+            <h3>Notes</h3>
+            <p>{{ feature.notes }}</p>
+        </div>
+        {% endif %}
+
+        {% if feature.links %}
+        <div class="feature-resources">
+            <h3>Resources</h3>
+            <ul>
+                {% for link in feature.links %}
+                <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

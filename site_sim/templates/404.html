@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Feature not found | Can I use...{% endblock %}
+
+{% block content %}
+<div class="not-found">
+    <h2>Feature not found</h2>
+    <p>The feature "{{ feature_id }}" was not found in our database.</p>
+    <p>Try <a href="/">searching</a> for the feature or browse the <a href="/ciu/index">feature index</a>.</p>
+</div>
+{% endblock %}

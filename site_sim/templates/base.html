@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Can I use... Support tables for HTML5, CSS3, etc{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a>
+        <a href="/ciu/news" class="nav-link">News</a>
+        <span class="nav-news">March 5, 2026 - <a href="/loading-lazy-attr">New feature: Lazy loading via attribute fo...</a></span>
+        <a href="/ciu/comparison" class="nav-link {% if request.path == '/ciu/comparison' %}active{% endif %}">Compare browsers</a>
+        <a href="/ciu/about" class="nav-link {% if request.path == '/ciu/about' %}active{% endif %}">About</a>
+    </nav>
+
+    <header class="search-header">
+        <form action="/" method="GET" class="search-form" id="searchForm">
+            <span class="logo-text">Can I use</span>
+            <input type="text" name="search" id="searchInput" value="{{ request.args.get('search', '') }}" placeholder="" autocomplete="off">
+            <a href="#" class="help-icon">?</a>
+            <a href="#" class="settings-link"><span class="settings-icon">&#9881;</span> Settings</a>
+        </form>
+        {% if request.args.get('search') %}
+        <div class="result-count">{{ total }} result{{ 's' if total != 1 else '' }}</div>
+        {% endif %}
+    </header>
+
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

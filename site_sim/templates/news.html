@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}News | Can I use... Support tables for HTML5, CSS3, etc{% endblock %}
+
+{% block content %}
+<div class="news-page">
+    <h2>Latest News</h2>
+    <div class="news-list">
+        {% for feat in latest %}
+        <article class="news-item">
+            <time>{{ feat.date_added }}</time>
+            <h3><a href="/{{ feat.id }}">New feature: {{ feat.title }}</a></h3>
+            <p>{{ feat.description[:120] }}...</p>
+        </article>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
